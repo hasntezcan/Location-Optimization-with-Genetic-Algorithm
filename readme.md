@@ -6,6 +6,8 @@ Put them all in the busiest streets and most people are happy, but some neighbor
 
 We tried it on parcel lockers in Kadıköy, Istanbul. It was our graduation project in Computer Engineering.
 
+**[Read the report (PDF, 59 pages)](docs/graduation-report.pdf)**, supervised by Assist. Prof. Dr. Fabio Stroppa at Kadir Has University.
+
 ![The dashboard: a chart of the alternatives on the left, the recommended lockers on a map of Kadıköy on the right](docs/images/dashboard.png)
 
 *Blue dots are the recommended lockers, red ones already exist. The dashboard is in Turkish.*
@@ -66,7 +68,7 @@ To run only the algorithm, use `mvn -q compile exec:java` in the main folder. Th
 | [`parcel-locker-ui`](parcel-locker-ui) | The dashboard (Next.js, TypeScript, Leaflet) |
 | [`scripts`](scripts) and [`python`](python) | Data preparation, charts and analysis |
 | [`data`](data) | The grid, the distances and the existing lockers |
-| [`docs`](docs) | Technical notes, starting with [development notes](docs/DEVELOPMENT.md) |
+| [`docs`](docs) | The [graduation report](docs/graduation-report.pdf) and technical notes, starting with [development notes](docs/DEVELOPMENT.md) |
 
 ## Team
 
